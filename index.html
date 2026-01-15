@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+</head>
+<body>
+  <!--
+  <header class="bg-dark p-3 col-12 text-white d-flex align-items-center justify-content-between">
+    <div class="container  d-flex align-items-center justify-content-between ">
+      <h4>شركة المنظفات الحديثة</h4>
+    <nav class="d-flex gap-3 ">
+      <a href=""class="text-decoration-none" > الرئيسية</a>
+      <a href=""class="text-decoration-none" > من نحن </a>
+      <a href=""class="text-decoration-none" > منتجاتنا</a>
+    </nav>
+    </div>
+  
+    
+    </header>-->
+
+    <header>
+  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container">
+      <a class="navbar-brand " href="#home">شركة المنظفات الحديثة</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="تبديل التنقل">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item">
+            <a class="nav-link active" href="#home">الرئيسية</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#about">من نحن</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#products">منتجاتنا</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#contact">اتصل بنا</a>
+          </li>
+
+        </ul>
+      </div>
+    </div>
+  </nav>
+    </header>
+   
+
+<section id="home" style="position: relative; background-image: url('./bdc448ca35926eac4dc8596e528d2efc.jpg'); background-size: cover; background-position: center; height: 850px; display: flex; align-items: center; justify-content: center; overflow: hidden;">
+  
+  <!-- Overlay -->
+  <div style="position: absolute; top:0; left:0; width:100%; height:100%; background-color: rgba(0,0,0,0.4); z-index:1;"></div>
+
+  <!-- النص والزر -->
+  <div style="position: relative; z-index:2; text-align:center; color:white;">
+    <h1 >شركة المنظفات الحديثة</h1>
+    <p>أفضل منظفات للأسطح والأرضيات مع جودة عالية وأسعار مناسبة</p>
+    <a href="#contact" class="btn btn-light mt-3">تواصل معنا</a>
+  </div>
+
+</section>
+
+<style>
+body {
+  padding-top: 70px; /* ارتفاع Navbar */
+}
+</style>
+<section id="features" class="py-5 text-center">
+  <div class="container">
+    <h2>لماذا تختارنا؟</h2>
+    <div class="row mt-4">
+      <div class="col-md-3">
+        <i class="bi bi-check-circle" style="font-size: 2rem; color: green;"></i>
+        <h5 class="mt-2">جودة عالية</h5>
+        <p>منتجات تنظيف بأعلى المعايير لضمان أفضل نتائج.</p>
+      </div>
+      <div class="col-md-3">
+        <i class="bi bi-shield-check" style="font-size: 2rem; color: green;"></i>
+        <h5 class="mt-2">آمنة وفعالة</h5>
+        <p>مكونات آمنة لجميع الأسطح والعائلة.</p>
+      </div>
+      <div class="col-md-3">
+        <i class="bi bi-truck" style="font-size: 2rem; color: green;"></i>
+        <h5 class="mt-2">خدمة توصيل</h5>
+        <p>نقوم بتوصيل المنتجات إلى باب منزلك بسرعة.</p>
+      </div>
+      <div class="col-md-3">
+        <i class="bi bi-currency-dollar" style="font-size: 2rem; color: green;"></i>
+        <h5 class="mt-2">أسعار مناسبة</h5>
+        <p>أفضل المنتجات بأسعار تنافسية لجميع العملاء.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section id="about" class="about py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <!-- النص -->
+      <div class="col-lg-6">
+        <h2>من نحن</h2>
+        <p>
+          شركة المنظفات الحديثة توفر أفضل منتجات التنظيف للأسطح والأرضيات بجودة عالية وسهولة استخدام.
+          نركز على منتجات آمنة وفعالة لجميع العملاء في غزة، مع خدمة توصيل سريعة وأسعار مناسبة.
+        </p>
+        <a href="#products" class="btn btn-success mt-3">تصفح منتجاتنا</a>
+      </div>
+      <!-- الصورة -->
+      <div class="col-lg-6 text-center">
+        <img src="./WhatsApp Image 2026-01-11 at 8.44.38 AM.jpeg" class="img-fluid rounded" alt="فريق المنظفات">
+      </div>
+    </div>
+  </div>
+</section>
+<section id="products" class="py-5">
+  <div class="container">
+    <h2 class="text-center mb-5">منتجاتنا</h2>
+    <div class="row">
+      <!-- المنتج 1 -->
+      <div class="col-md-3 mb-4">
+        <div class="card h-100 text-center">
+          <img src="./images.jfif" class="card-img-top" alt="منظف الأسطح">
+          <div class="card-body">
+            <h5 class="card-title">منظف ملابس</h5>
+            <p class="card-text">مسحوق للغسالات الاوتاوماتيك تاتش اوف داوني معطر من تايد 8كجم </p>
+          </div>
+        </div>
+      </div>
+      <!-- المنتج 2 -->
+      <div class="col-md-3 mb-4">
+        <div class="card h-100 text-center">
+          <img src="./shopping.webp" class="card-img-top" alt="منظف الأرضيات">
+          <div class="card-body">
+            <h5 class="card-title">منظف المطبخ  </h5>
+            <p class="card-text">يزيل الدهون والأوساخ من الأسطح والمطابخ بسهولة.</p>
+          </div>
+        </div>
+      </div>
+      <!-- المنتج 3 -->
+      <div class="col-md-3 mb-4">
+        <div class="card h-100 text-center">
+          <img src="./61BTm1FsUQL._AC_SY741_.jpg" class="card-img-top" alt="معقم الأسطح">
+          <div class="card-body">
+            <h5 class="card-title">معقم الارضيات  </h5>
+            <p class="card-text">كلوروكس سائل تبييض اورجينال 950 مل  منتج قوي لازالة الاوساخ والحفاظ على لمعان الارضيات </p>
+          </div>
+        </div>
+      </div>
+      <!-- المنتج 4 -->
+      <div class="col-md-3 mb-4">
+        <div class="card h-100 text-center">
+          <img src="./shopping (1).webp" class="card-img-top" alt="منظف المطبخ">
+          <div class="card-body">
+            <h5 class="card-title">منظف الارضيات </h5>
+            <p class="card-text">فرشاة ناعمة كلاسيكو بمقبض</p>
+          </div>
+        </div>
+      </div>
+       <div class="col-md-3 mb-4">
+        <div class="card h-100 text-center">
+          <img src="./fine.webp" class="card-img-top" alt="منظف المطبخ">
+          <div class="card-body">
+            <h5 class="card-title">مناديل للوجه </h5>
+            <p class="card-text">عناية فائقة لبشرة حساسة مع تركيبة طبيعية </p>
+          </div>
+        </div>
+      </div>
+        <div class="col-md-3 mb-4">
+        <div class="card h-100 text-center">
+          <img src="./sfanga.avif" class="card-img-top" alt="منظف المطبخ">
+          <div class="card-body">
+            <h5 class="card-title">اسفنجة مطبخ </h5>
+            <p class="card-text">تنظيف قوي ازالة الاوساخ الصعبة </p>
+          </div>
+        </div>
+      </div>
+        <div class="col-md-3 mb-4">
+        <div class="card h-100 text-center">
+          <img src="./moader.avif" class="card-img-top" alt="منظف المطبخ">
+          <div class="card-body">
+            <h5 class="card-title">معطر جو </h5>
+            <p class="card-text">يزيل الروائح المزعجة ويمنحك رائحة منعشة تدوم طويلا </p>
+          </div>
+        </div>
+      </div>
+        <div class="col-md-3 mb-4">
+        <div class="card h-100 text-center">
+          <img src="./goanti.avif" class="card-img-top" alt="منظف المطبخ">
+          <div class="card-body">
+            <h5 class="card-title">جوانتي لتنظيف الاطباق (متعدد الاستخدام)</h5>
+            <p class="card-text">للحفاظ غلى يدين نظيفة وامنة بفضل قوته ومرونته </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<section id="contact" class="contact py-5">
+  <div class="container">
+
+    <!-- عنوان السيكشن -->
+    <div class="text-center mb-5">
+      <h2>اتصل بنا</h2>
+      <p>نسعد بتواصلكم معنا للاستفسار عن منتجاتنا أو طلب عرض سعر</p>
+    </div>
+
+    <div class="row">
+
+      <!-- معلومات التواصل -->
+      <div class="col-lg-4 mb-4">
+        <div class="info-box mb-3">
+          <h5>📍 العنوان</h5>
+          <p>غزة – فلسطين</p>
+        </div>
+
+        <div class="info-box mb-3">
+          <h5>📞 الهاتف</h5>
+          <p>0590000000</p>
+        </div>
+
+        <div class="info-box">
+          <h5>✉️ البريد الإلكتروني</h5>
+          <p>info@cleaning.com</p>
+        </div>
+      </div>
+
+      <!-- نموذج التواصل -->
+      <div class="col-lg-8">
+        <form>
+          <div class="row">
+            <div class="col-md-6 mb-3">
+              <input type="text" class="form-control" placeholder="الاسم الكامل">
+            </div>
+            <div class="col-md-6 mb-3">
+              <input type="email" class="form-control" placeholder="البريد الإلكتروني">
+            </div>
+          </div>
+
+          <div class="mb-3">
+            <input type="text" class="form-control" placeholder="الموضوع">
+          </div>
+
+          <div class="mb-3">
+            <textarea class="form-control" rows="5" placeholder="رسالتك"></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-success">إرسال الرسالة</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+<footer class="footer bg-dark text-white pt-4">
+  <div class="container">
+    <div class="row">
+
+      <!-- اسم الشركة -->
+      <div class="col-lg-4 col-md-6 mb-4">
+        <h4>شركة المنظفات الحديثة</h4>
+        <p>
+          نوفر منتجات تنظيف عالية الجودة للأسطح والأرضيات
+          بأسعار مناسبة وخدمة موثوقة داخل غزة.
+        </p>
+        <div class="social-links mt-3">
+          <a href="#" class="text-white me-3 fs-4">
+           <i class="bi bi-facebook"></i>
+          </a>
+         <a href="#" class="text-white me-3 fs-4">
+           <i class="bi bi-instagram"></i>
+          </a>
+           <a href="#" class="text-white fs-4">
+             <i class="bi bi-whatsapp"></i>
+           </a>
+        </div>
+
+
+
+      </div>
+
+      <!-- روابط الموقع -->
+      <div class="col-lg-4 col-md-6 mb-4">
+        <h5>روابط سريعة</h5>
+        <ul class="list-unstyled">
+          <li><a href="#home" class="text-white text-decoration-none">الرئيسية</a></li>
+          <li><a href="#about" class="text-white text-decoration-none">من نحن</a></li>
+          <li><a href="#products" class="text-white text-decoration-none">منتجاتنا</a></li>
+          <li><a href="#contact" class="text-white text-decoration-none">اتصل بنا</a></li>
+        </ul>
+      </div>
+
+      <!-- معلومات التواصل -->
+      <div class="col-lg-4 col-md-12 mb-4">
+        <h5>معلومات التواصل</h5>
+        <p>📍 غزة – فلسطين</p>
+        <p>📞 0590000000</p>
+        <p>✉️ info@cleaning.com</p>
+      </div>
+
+    </div>
+
+    <!-- الحقوق -->
+    <div class="text-center border-top pt-3 mt-3">
+      <p class="mb-0">
+        © 2026 شركة المنظفات الحديثة – جميع الحقوق محفوظة
+      </p>
+    </div>
+
+
+
+  </div>
+</footer>
+
+
+
+
+
+</body>
+</html>

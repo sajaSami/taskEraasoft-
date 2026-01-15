@@ -1,0 +1,80 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#features h2 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+  color: #333;
+}
+
+#features h5 {
+  margin-top: 10px;
+  color: #333;
+}
+
+#features p {
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.about {
+  background-color: #f9f9f9; /* خلفية فاتحة مثل قالب Green */
+}
+
+.about h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.about p {
+  font-size: 1.1rem;
+  color: #555;
+  line-height: 1.8;
+}
+
+.about .btn-success {
+  background-color: #28a745; /* نفس ألوان Green */
+  border-color: #28a745;
+}
+
+#products .card-img-top {
+  height: 220px;
+  object-fit: contain;   /* تظهر الصورة كاملة */
+  background-color: #f8f9fa; /* خلفية خفيفة */
+  padding: 10px;
+}
+.contact {
+  background-color: #f9f9f9;
+}
+
+.contact h2 {
+  color: #2c7a4b;
+  font-weight: bold;
+}
+
+.info-box {
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.05);
+}
+
+.footer h4,
+.footer h5 {
+  font-weight: bold;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+.social-links a:hover {
+  color: #d4f5e2;
+}
+
+
+
